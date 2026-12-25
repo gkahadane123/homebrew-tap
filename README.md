@@ -7,16 +7,19 @@ macOS 14 or later and Apple silicon.
 brew install --cask gkahadane123/tap/magpie-clipboard
 ```
 
-Then open Magpie from Applications.
+The first time, Homebrew asks whether to trust this source: press `y` for yes. Then open
+Magpie from Applications.
 
 | To | Type this |
 |---|---|
-| Get a new version | `brew upgrade magpie-clipboard` |
+| Get a new version | `brew upgrade gkahadane123/tap/magpie-clipboard` |
 | Remove it, and keep your clips | `brew uninstall magpie-clipboard` |
 | Remove it, and put your clips in the Bin as well | `brew uninstall --zap magpie-clipboard` |
 
 Worth knowing:
 
+- **For a new version, use the long name.** With it, Homebrew looks right away. With
+  `magpie-clipboard` alone it looks once a day, and until then says that you have the latest.
 - **It is `magpie-clipboard`, not `magpie`.** That one is somebody else's app, and the two
   can't be in one folder.
 - **"There is already an App at '/Applications/Magpie.app'"** mostly means that you have
